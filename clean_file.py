@@ -1,6 +1,10 @@
 import sqlite3
+from pathlib import Path
 
-con = sqlite3.connect(r"C:\Users\vanqu\OneDrive\Documents\car_accident_project\data\crash.db")
+PROJECT = Path(__file__).resolve().parent
+DB_PATH = PROJECT / "data" / "crash.db"
+
+con = sqlite3.connect(DB_PATH)
 con.executescript("""
 DROP TABLE IF EXISTS clean_crash;
 
