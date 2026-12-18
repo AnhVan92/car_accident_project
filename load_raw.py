@@ -5,7 +5,7 @@ import sqlite3
 import zipfile
 from pathlib import Path
 
-PROJECT = Path(r"C:\Users\vanqu\OneDrive\Documents\car_accident_project")
+PROJECT = Path(__file__).resolve().parent
 FARS = PROJECT / "data" / "raw" / "fars"
 DB = PROJECT / "data" / "crash.db"
 TABLES = ("accident", "vehicle", "person")
