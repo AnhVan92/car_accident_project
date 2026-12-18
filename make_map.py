@@ -5,7 +5,7 @@ from pathlib import Path
 import folium
 from folium.plugins import HeatMap
 
-PROJECT = Path(r"C:\Users\vanqu\OneDrive\Documents\car_accident_project")
+PROJECT = Path(__file__).resolve().parent
 
 con = sqlite3.connect(PROJECT / "data" / "crash.db")
 
