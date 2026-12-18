@@ -1,9 +1,22 @@
+
+# Raw and generated data
 data/raw/
+data/processed/
+data/external/
 data/crash.db
+data/results/
+
+# Python cache
 __pycache__/
 *.py[cod]
-.vscode/
+
+# Virtual environments
 .venv/
 venv/
+
+# Editor settings
+.vscode/
+
+# Operating system files
 Thumbs.db
 .DS_Store

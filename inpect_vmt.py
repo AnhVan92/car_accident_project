@@ -2,7 +2,7 @@
 import pandas as pd
 from pathlib import Path
 
-PROJECT = Path(r"C:\Users\vanqu\OneDrive\Documents\car_accident_project")
+PROJECT = Path(__file__).resolve().parent
 
 file_path = PROJECT / "data" / "external" / "fhwa_vmt_raw.csv"
 
