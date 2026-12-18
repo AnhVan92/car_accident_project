@@ -29,53 +29,11 @@
     }
   </style>
 </head>
-  <section id="insights">
-  <h2>Key Insights</h2>
-
-  <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;">
-    <div style="border:1px solid #ddd; padding:16px;">
-      <h3>Raw-count peak</h3>
-      <p><strong>2023</strong> had 732 fatal crash records in the cleaned statewide table,
-      the highest annual count shown.</p>
-    </div>
-
-    <div style="border:1px solid #ddd; padding:16px;">
-      <h3>Exposure-adjusted peak</h3>
-      <p>The highest rate was approximately <strong>1.224 fatal crashes per
-      100 million vehicle-miles</strong> in 2023.</p>
-    </div>
-
-    <div style="border:1px solid #ddd; padding:16px;">
-      <h3>2024 change</h3>
-      <p>Both the count and exposure-adjusted rate declined from 2023 to 2024,
-      although 2024 remained above the 2015–2019 rates shown.</p>
-    </div>
-  </div>
-
-  <h3>Interpretation</h3>
-  <ul>
-    <li>From 2015–2019, the exposure-adjusted rate was generally around
-      0.79–0.87 fatal crashes per 100 million VMT.</li>
-    <li>The rate increased substantially around 2020–2023, with a peak in
-      2023, before declining in 2024.</li>
-    <li>The raw annual-count chart and the VMT-normalized chart answer
-      different questions: annual burden versus crash frequency relative to
-      distance traveled.</li>
-    <li>The heat map shows spatial concentration; it should not be interpreted
-      as county risk because it does not normalize for population or traffic.</li>
-  </ul>
-
-  <p>
-    <strong>Limitations:</strong> These are descriptive associations, not proof
-    of cause. FARS records fatal crashes rather than all collisions or all
-    deaths. VMT is statewide, and changes in travel, reporting completeness,
-    and FARS revisions may affect comparisons.
-  </p>
-</section>
 <body>
   <h1>Washington Fatal Crash Analysis</h1>
 
   <nav>
+    <a href="#insights">Insights</a>
     <a href="#annual-count">Annual count</a>
     <a href="#crash-rate">Crash rate</a>
     <a href="#heat-map">Heat map</a>
@@ -85,13 +43,56 @@
     Analysis of Washington fatal crash records from 2015–2024,
     with annual counts and fatal crashes adjusted for vehicle-miles traveled.
   </p>
-  <p>
-  <strong>Takeaway:</strong> Washington’s annual fatal-crash count was highest
-  in 2023 in the cleaned statewide table.
-</p>
+
+  <section id="insights">
+    <h2>Key Insights</h2>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px;">
+      <div style="border:1px solid #ddd; padding:16px;">
+        <h3>Raw-count peak</h3>
+        <p><strong>2023</strong> had 732 fatal crash records in the cleaned statewide table,
+        the highest annual count shown.</p>
+      </div>
+
+      <div style="border:1px solid #ddd; padding:16px;">
+        <h3>Exposure-adjusted peak</h3>
+        <p>The highest rate was approximately <strong>1.224 fatal crashes per
+        100 million vehicle-miles</strong> in 2023.</p>
+      </div>
+
+      <div style="border:1px solid #ddd; padding:16px;">
+        <h3>2024 change</h3>
+        <p>Both the count and exposure-adjusted rate declined from 2023 to 2024,
+        although 2024 remained above the 2015–2019 rates shown.</p>
+      </div>
+    </div>
+
+    <h3>Interpretation</h3>
+    <ul>
+      <li>From 2015–2019, the exposure-adjusted rate was generally around
+        0.79–0.87 fatal crashes per 100 million VMT.</li>
+      <li>The rate increased substantially around 2020–2023, with a peak in
+        2023, before declining in 2024.</li>
+      <li>The raw annual-count chart and VMT-normalized chart answer different
+        questions: annual burden versus crash frequency relative to distance traveled.</li>
+      <li>The heat map shows spatial concentration; it should not be interpreted
+        as county risk because it does not normalize for population or traffic.</li>
+    </ul>
+
+    <p>
+      <strong>Limitations:</strong> These are descriptive associations, not proof
+      of cause. FARS records fatal crashes rather than all collisions or all
+      deaths. VMT is statewide, and changes in travel, reporting completeness,
+      and FARS revisions may affect comparisons.
+    </p>
+  </section>
 
   <section id="annual-count">
     <h2>Fatal Crashes by Year</h2>
+    <p>
+      <strong>Takeaway:</strong> Washington’s annual fatal-crash count was highest
+      in 2023 in the cleaned statewide table.
+    </p>
     <img src="fatal_crashes_by_year.svg"
          alt="Washington fatal crashes by year">
   </section>
@@ -101,9 +102,9 @@
     <img src="fatal_crash_rate.png"
          alt="Washington fatal crash rate per 100 million vehicle-miles traveled">
     <p>
-  <strong>Takeaway:</strong> The exposure-adjusted rate peaked in 2023 and
-  declined in 2024.
-</p>
+      <strong>Takeaway:</strong> The exposure-adjusted rate peaked in 2023 and
+      declined in 2024.
+    </p>
   </section>
 
   <section id="heat-map">
