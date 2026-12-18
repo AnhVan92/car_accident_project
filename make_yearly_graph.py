@@ -2,7 +2,7 @@ import math
 import sqlite3
 from pathlib import Path
 
-PROJECT = Path(r"C:\Users\vanqu\OneDrive\Documents\car_accident_project")
+PROJECT = Path(__file__).resolve().parent
 DB = PROJECT / "data" / "crash.db"
 OUT = PROJECT / "data" / "results" / "fatal_crashes_by_year.svg"
 
