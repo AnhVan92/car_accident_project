@@ -3,7 +3,7 @@ import sqlite3
 import pandas as pd
 import matplotlib.pyplot as plt
 
-PROJECT = Path(r"C:\Users\vanqu\OneDrive\Documents\car_accident_project")
+PROJECT = Path(__file__).resolve().parent
 DB = PROJECT / "data" / "crash.db"
 VMT_FILE = PROJECT / "data" / "processed" / "washington_vmt_2015_2024.csv"
 
