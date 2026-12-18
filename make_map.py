@@ -21,7 +21,7 @@ con.close()
 crash_map = folium.Map(
     location=[47.4, -120.5],
     zoom_start=7,
-    tiles="OpenStreetMap"
+    tiles="CartoDB positron"
 )
 
 HeatMap(points, radius=10, blur=12).add_to(crash_map)
