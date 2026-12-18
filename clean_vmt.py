@@ -2,7 +2,7 @@
 import pandas as pd
 from pathlib import Path
 
-PROJECT = Path(r"C:\Users\vanqu\OneDrive\Documents\car_accident_project")
+PROJECT = Path(__file__).resolve().parent
 
 # Read original FHWA data
 file_path = PROJECT / "data" / "external" / "fhwa_vmt_raw.csv"
